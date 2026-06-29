@@ -1,4 +1,4 @@
-# Responsive landing page
+# Responsive Landing Page
 
 This project is a clean and responsive landing page developed using HTML5 and CSS3 as part of the Elevate Labs Web Development Internship.
 
@@ -18,10 +18,13 @@ This project is a clean and responsive landing page developed using HTML5 and CS
 - CSS3
 
 ## Folder Structure
+
+```
 LandingPage/
-|__ index.html
-|__ style.css
-|__ README.md
+│── index.html
+│── style.css
+└── README.md
+```
 
 ## How to Run
 
